@@ -1,0 +1,99 @@
+/* Layout container using Flexbox for vertical structure */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: #43c454 ;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Task 2: Responsive Grid for Sensor Cards  */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Flexbox for individual card alignment [cite: 115] */
+.status-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.status-good { background: #e8f5e9; color: #2e7d32; }
+.status-warning { background: #ffebee; color: #c62828; }
+
+/* Alert List layout */
+.alerts-list {
+  list-style: none;
+  padding: 0;
+}
+
+.alert-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  margin-bottom: 10px;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 5px solid #c62828;
+}
+
+.dismiss-btn {
+  background: #9b8d8d;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.status-card.inactive {
+  background-color: #f0f0f0;
+  border: 1px dashed #ccc;
+  opacity: 0.7;
+  filter: grayscale(1); /* Makes the icon and colors look disabled */
+}
+
+.status-card.inactive .value {
+  color: #999;
+}
+
+.status-off {
+  background: #e0e0e0;
+  color: #666;
+}
+
+/* Style for the toggle button */
+.power-btn {
+  margin-top: 15px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #2e7d32;
+  background: transparent;
+  color: #2e7d32;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.power-btn:hover {
+  background: #2e7d32;
+  color: white;
+}
+
+.dismiss-btn:hover { background: #504c4c; }
